@@ -22,6 +22,6 @@
 <p align="center">
   <a href="https://captainworm.atabook.org/">♡ 𝚊𝚝𝚊𝚋𝚘𝚘𝚔 </a> ㅤꨄ︎ㅤ
   <a href="https://github.com/A-ReGect"> ♡ ᴏᴜʀ ᴍᴀɪɴ ᴀᴄᴄ ♡</a> ㅤꨄ︎ㅤ
-  <a href="https://obsessic.straw.page/"> 𝚜𝚝𝚛𝚊𝚠𝚙𝚊𝚐𝚎  ♡</a>
+  <a href="https://traviiss.straw.page/"> 𝚜𝚝𝚛𝚊𝚠𝚙𝚊𝚐𝚎  ♡</a>
 </p>
 
