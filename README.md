@@ -13,7 +13,7 @@
 ㅤㅤ
 ㅤㅤ
 ㅤㅤ
-<p align="center"> ིྀㅤ 𓎟ᛝ𓎟𓎟ㅤ　†ㅤ　mᥲ𝗍ᥴһіᥒg ᥕ/ㅤ <a href="https://github.com/EvilMortyIrl">𝒃𝒔𝒇 ♡ </a>ㅤ ₊ㅤ 𝖨Ԝ𝖤𝖢 ໒꒱
+<p align="center"> ིྀㅤ 𓎟ᛝ𓎟𓎟ㅤ　†ㅤ　mᥲ𝗍ᥴһіᥒg ᥕ/ㅤ <a href="https://github.com/rustyslove">𝒃𝒔𝒇 ♡ </a>ㅤ ₊ㅤ 𝖨Ԝ𝖤𝖢 ໒꒱
 
 ㅤㅤ
 ㅤㅤㅤ
